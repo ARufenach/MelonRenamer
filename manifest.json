@@ -1,10 +1,31 @@
 {
   "$schema": "https://raw.githubusercontent.com/ShokoAnime/ShokoServer/master/Shoko.BuildTools/manifest.schema.json",
-  "id": "2417d265-b589-4a99-afee-385aa105ffac",
   "type": "package",
+  "id": "2417d265-b589-4a99-afee-385aa105ffac",
   "name": "MelonRenamer",
   "overview": "Melon Custom Renamer (Linux), heavily inspired by CazzarRenamer",
   "authors": "ActuallyAMelon",
   "repository_url": "https://github.com/ARufenach/MelonRenamer",
-  "releases": []
+  "tags": [
+    "service-registration",
+    "relocation-provider"
+  ],
+  "releases": [
+    {
+      "version": "1.0.0",
+      "tag": "1.0.0",
+      "released_at": "2026-12-13T02:10:25.2032529Z",
+      "channel": "Stable",
+      "release_notes": "yeah",
+      "dependencies": [],
+      "archives": [
+        {
+          "runtime": "any",
+          "abstraction": "6.0.0",
+          "url": "https://github.com/ARufenach/MelonRenamer/releases/download/1.0.0/MelonRenamer-1.0.0-any.zip",
+          "checksum": "sha256:541b2ffa62e6f073e32ca37948e923ba79466a8e2dc4cd21111c743dac6fbfaf"
+        }
+      ]
+    }
+  ]
 }
