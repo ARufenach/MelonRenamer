@@ -22,10 +22,21 @@ jobs:
         with:
           global-json-file: global.json
 
+      - name: Restore packages
+        run: dotnet restore source/Renamer.Melon.csproj
+
       - name: Check the version matches the tag
+        env:
+          TAG: ${{ github.event.release.tag_name }}
         run: |
-          TAG="${{ github.event.release.tag_name }}"
-          VERSION=$(dotnet msbuild source/*.csproj -getProperty:Version -nologo)
+          set -euo pipefail
+          if ! OUTPUT=$(dotnet msbuild source/Renamer.Melon.csproj -getProperty:Version -nologo 2>&1); then
+            echo "msbuild failed:" >&2
+            echo "${OUTPUT}" >&2
+            exit 1
+          fi
+          VERSION=$(echo "${OUTPUT}" | tail -n 1 | tr -d '[:space:]')
+          echo "Tag: '${TAG}'  Version: '${VERSION}'"
           if [ "${TAG#v}" != "${VERSION}" ]; then
             echo "Tag ${TAG} does not match <Version> ${VERSION}." >&2
             exit 1
