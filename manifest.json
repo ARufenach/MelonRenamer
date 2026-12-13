@@ -1,10 +1,10 @@
 {
   "$schema": "https://raw.githubusercontent.com/ShokoAnime/ShokoServer/master/Shoko.BuildTools/manifest.schema.json",
-  "id": "00000000-0000-0000-0000-000000000001",
+  "id": "2417d265-b589-4a99-afee-385aa105ffac",
   "type": "package",
-  "name": "Template",
-  "overview": "A Shoko plugin.",
-  "authors": "",
-  "repository_url": "",
+  "name": "MelonRenamer",
+  "overview": "Melon Custom Renamer (Linux), heavily inspired by CazzarRenamer",
+  "authors": "ActuallyAMelon",
+  "repository_url": "https://github.com/ARufenach/MelonRenamer",
   "releases": []
 }
